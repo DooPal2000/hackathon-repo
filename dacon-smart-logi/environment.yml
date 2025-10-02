@@ -1,0 +1,14 @@
+name: dacon_smart_logi
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pandas
+  - numpy
+  - scikit-learn
+  - lightgbm
+  - xgboost           
+  - catboost         
+  - pip
+  - pip:
+      - wheel
